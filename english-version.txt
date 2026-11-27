@@ -1,0 +1,39 @@
+Prism Pop — Game Info (English)
+===============================
+
+Title:
+Prism Pop — Color-Matching Block Puzzle
+
+Category:
+Casual (Puzzle · Block · Match-3 · 10x10 · 3D · Single-player · Browser · Free)
+
+TAGS:
+Casual, Puzzle, Block, Match-3, Color Match, 10x10 Grid, Brain Teaser, Casual Puzzle, 3D, Single-player, Level-Based, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls
+
+Short Description:
+Prism Pop is a bright, relaxing block puzzle that mixes the classic 10×10 placement formula with a color-matching twist. Drag glossy candy prisms onto the board, line up three or more of the same color horizontally or vertically to clear them, and chase the level target before no piece fits. Eight hand-crafted levels add full-line clears, chain combos, wild prisms, stone blocks, frozen cells, a golden double-score zone and color bombs — plus an endless mode for a pure high-score chase. No timer.
+
+How to Play:
+The board is a ten-by-ten grid. A tray on the right holds three pieces. Each piece is a small cluster of glossy jelly prisms in one of six colors — coral pink, orange, lemon yellow, mint green, sky blue and lavender purple. Pick one piece and drag it onto an empty spot on the board. Drop it and the prisms lock into their cells.
+
+Line up three or more prisms of the same color in a row or a column and they pop, scoring points and opening space. The match rule is the whole trick: a smart move clears space while setting up your next match, so a small three-in-a-row now is often worth more than a crowded board later.
+
+Scoring: base 10 points per clear, plus 5 for every extra cell beyond the third. Fill a full row or column and the whole line clears for a 100-point bonus. Chain multiple clears in one drop and the combo multiplier steps up by 0.5 each time. Keep the streak going across turns and it grows by another 0.4 per clear.
+
+Eight hand-crafted levels, each introducing one new mechanic:
+- Level 1: drag, drop, match three.
+- Level 2: full rows and columns also clear.
+- Level 3: consecutive clears build a streak multiplier.
+- Level 4: the rainbow prism matches any color.
+- Level 5: stone cells crack when a clear happens next to them.
+- Level 6: frozen prisms thaw from adjacent clears.
+- Level 7: the golden center zone doubles clear scores.
+- Level 8: bomb prisms detonate nearby colors.
+
+Difficulty climbs from 1.0 to 5.2. The score target grows from 300 to 5200. Colors unlock progressively (3 → 4 → 5 → 6). Each level gives two swaps of the tray; a rewarded video adds three more. Run out of space and the run ends — watch a short ad to revive.
+
+Endless mode unlocks after the campaign. All eight mechanics stack, no target score, six colors from the start, the run only ends when no piece fits.
+
+No timer. Plan ahead. Keep the center open and place awkward long pieces early. The art is 3D cartoon jelly prisms on a cream-and-lavender workshop backdrop, with a warm studio light rig and soft shadows.
+
+Free, no install, no account. Drag a piece. Line up three.
